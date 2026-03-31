@@ -143,3 +143,18 @@ footer {
 .large {
 	font-size: 125%;
 }
+/* speaker page styling */
+.speaker {
+
+	& h1 {
+		color: var(--accent-color);
+	}
+
+	& h2 {
+		color: black;
+	}
+
+	& p {
+		padding: .5em 0;
+	}
+}
